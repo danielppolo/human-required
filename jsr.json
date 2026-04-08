@@ -1,0 +1,11 @@
+{
+  "name": "@danielpolo/human-required",
+  "version": "1.0.0",
+  "exports": "./src/index.ts",
+  "dependencies": {
+    "http-status-codes": "npm:http-status-codes@^2.3.0"
+  },
+  "publish": {
+    "include": ["src", "jsr.json", "README.md", "LICENSE"]
+  }
+}
